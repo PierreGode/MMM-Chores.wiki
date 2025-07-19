@@ -16,7 +16,7 @@ MMM-Chores uses MagicMirror’s built in `logger` module. Log messages are print
    - `5003` is the default port defined by `config.adminPort` in `config.js`.
 2. **HTTPS**: If you created certificates in `certs/server.key` and `certs/server.crt`, HTTPS is available on `https://<mirror-ip>:5004/` (port `adminPort + 1`).
 3. **Raspberry Pi**: Open a browser on another device on the same network and visit the address above. Make sure the Pi and your device share the same Wi‑Fi or wired network.
-4. **Running on a PC**: Use the IP of that computer instead of the Pi.
+4. **Running on a PC**: Use the IP of that computer.
 5. **Docker container**: Expose the admin port when starting the container, e.g. `docker run -p 5003:5003 ...`. Then browse to `http://<host-ip>:5003/`.
 
 > **Caution**: The admin portal is intended for local network access only. Avoid exposing the port directly to the internet.
