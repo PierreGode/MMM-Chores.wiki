@@ -52,7 +52,7 @@ Use one of the following methods on the device running MagicMirror:
 - Run `hostname -I` in a terminal to list IP addresses.
 - If using a Raspberry Pi with a desktop environment, open the network icon to view the current IP.
 
-# MMM-Chores Docker Usage Guide
+## MMM-Chores Docker Usage Guide
 
 This section focuses on running **MMM-Chores** within a MagicMirror Docker container, covering best practices for port exposure, networking, and troubleshooting.
 
