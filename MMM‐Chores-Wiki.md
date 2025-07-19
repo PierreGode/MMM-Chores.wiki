@@ -51,7 +51,31 @@ Use one of the following methods on the device running MagicMirror:
 
 - Run `hostname -I` in a terminal to list IP addresses.
 - If using a Raspberry Pi with a desktop environment, open the network icon to view the current IP.
-- On a Docker host, check the host machine’s IP. Containers typically use the host IP for external access when ports are forwarded.
+
+# MMM-Chores Docker Usage Guide
+
+This section focuses on running **MMM-Chores** within a MagicMirror Docker container, covering best practices for port exposure, networking, and troubleshooting.
+
+---
+
+## Overview
+
+When running MagicMirror inside Docker, the MMM-Chores admin portal runs as a separate web server inside the container on a configurable port (default `5003`). To access this portal from outside the container (your LAN or host machine), you must properly expose and map the ports.
+
+---
+
+## Recommended Docker Run Command
+
+Expose **both** the MagicMirror UI port (default `8080`) and the MMM-Chores admin port (default `5003`):
+
+```bash
+docker run -d \
+  --name magicmirror \
+  -p 8080:8080 \       # MagicMirror web UI port
+  -p 5003:5003 \       # MMM-Chores admin portal port
+  -v ~/magic_mirror/config:/opt/magic_mirror/config \
+  -v ~/magic_mirror/modules:/opt/magic_mirror/modules \
+  your-magicmirror-image
 
 ## Determining the Admin Portal IP
 
