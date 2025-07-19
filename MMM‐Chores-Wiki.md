@@ -77,6 +77,9 @@ docker run -d \
   -v ~/magic_mirror/modules:/opt/magic_mirror/modules \
   your-magicmirror-image
 
+```
+
+
 ##Docker Compose Example
 
 If you use docker-compose.yml, configure ports like this:
