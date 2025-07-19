@@ -77,6 +77,28 @@ docker run -d \
   -v ~/magic_mirror/modules:/opt/magic_mirror/modules \
   your-magicmirror-image
 
+##Docker Compose Example
+
+If you use docker-compose.yml, configure ports like this:
+
+```bash
+
+version: "3"
+
+services:
+  magicmirror:
+    image: your-magicmirror-image
+    container_name: magicmirror
+    ports:
+      - "8080:8080"   # MagicMirror UI
+      - "5003:5003"   # MMM-Chores Admin portal
+    volumes:
+      - ./config:/opt/magic_mirror/config
+      - ./modules:/opt/magic_mirror/modules
+    restart: unless-stopped
+
+```
+
 ## Determining the Admin Portal IP
 
 The admin portal listens on `0.0.0.0`, which means it is reachable on any IP of the host device. Once you know the device’s IP address from the previous section, open `http://<that-ip>:<adminPort>/` in your browser.
