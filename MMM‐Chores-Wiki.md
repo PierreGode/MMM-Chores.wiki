@@ -21,6 +21,29 @@ This page collects tips and instructions for running the **MMM-Chores** module a
 
 ---
 
+## ✅ Troubleshooting Checklist
+
+- [ ] Confirm that **MagicMirror is running** (use `pm2 status` or check the terminal if running manually).
+- [ ] Confirm that the **MMM-Chores module is present in `config/config.js`** and correctly configured.
+- [ ] Confirm that the **`adminPort` in `config.js` matches the port you're trying to access in the browser**.
+- [ ] Restart MagicMirror after any configuration change using `pm2 restart mm` or by stopping and starting the process manually.
+- [ ] Run `pm2 logs mm` or check the terminal logs to see if MMM-Chores started the admin server (look for "Admin portal started on port XXXX").
+- [ ] Use `curl http://<ip>:<port>` from another device on the same network to confirm the port is accessible.
+- [ ] Run `lsof -i :<port>` (e.g. `lsof -i :5003`) to see if another process is already using that port.
+- [ ] Run `hostname -I` on the Pi to find the correct IP address.
+- [ ] Confirm both your browser device and the MagicMirror device are connected to the **same local network**.
+- [ ] Temporarily disable firewalls (on Pi or router) that may block incoming connections on the admin port.
+
+### For Docker users:
+  - [ ] Confirm that the port is exposed with `-p 5003:5003` (or your chosen port).
+  - [ ] If using `docker-compose`, check the `ports:` section includes the admin port.
+  - [ ] Use `docker inspect <container>` to confirm the container is using `Bridge` or `Host` networking as needed.
+- [ ] Ensure HTTPS port (`adminPort + 1`, e.g. 5004) is only used if SSL certs exist in `certs/server.crt` and `server.key`.
+- [ ] Confirm `node_helper.js` is not throwing errors by checking the MagicMirror logs.
+- [ ] If all else fails, try accessing `http://localhost:<port>` directly from the Raspberry Pi to rule out external network issues.
+
+
+
 ## Reading Logs
 
 MMM-Chores uses MagicMirror’s built in `logger` module. Log messages are printed to the main MagicMirror log output.
