@@ -80,7 +80,7 @@ docker run -d \
 ```
 
 
-##Docker Compose Example
+## Docker Compose Example
 
 If you use docker-compose.yml, configure ports like this:
 
