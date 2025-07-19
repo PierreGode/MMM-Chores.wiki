@@ -2,6 +2,25 @@
 
 This page collects tips and instructions for running the **MMM-Chores** module and its admin portal. Use it as a troubleshooting reference for common issues such as reading logs, locating the admin UI and resolving port or network problems.
 
+---
+
+## 📚 Table of Contents
+
+- [Reading Logs](#reading-logs)
+- [Accessing the Admin Portal](#accessing-the-admin-portal)
+- [Changing the Admin Port](#changing-the-admin-port)
+- [Resolving Port Issues](#resolving-port-issues)
+- [Finding the MagicMirror IP Address](#finding-the-magicmirror-ip-address)
+- [MMM-Chores Docker Usage Guide](#mmm-chores-docker-usage-guide)
+- [Recommended Docker Run Command](#recommended-docker-run-command)
+- [Docker Compose Example](#docker-compose-example)
+- [Determining the Admin Portal IP](#determining-the-admin-portal-ip)
+- [Resolving IP Issues](#resolving-ip-issues)
+- [Related Files and Paths](#related-files-and-paths)
+- [Troubleshooting Checklist](#troubleshooting-checklist)
+
+---
+
 ## Reading Logs
 
 MMM-Chores uses MagicMirror’s built in `logger` module. Log messages are printed to the main MagicMirror log output.
