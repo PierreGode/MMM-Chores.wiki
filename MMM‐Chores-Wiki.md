@@ -42,6 +42,10 @@ This page collects tips and instructions for running the **MMM-Chores** module a
 - [ ] Confirm `node_helper.js` is not throwing errors by checking the MagicMirror logs.
 - [ ] If all else fails, try accessing `http://localhost:<port>` directly from the Raspberry Pi to rule out external network issues.
 
+## If page starts but no tasks are created 
+
+- [ ] Check that data.json has 
+been generated under modules/MMM-Chores/ if not generat manually with touch data.json in that folder 
 
 
 ## Reading Logs
