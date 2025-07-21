@@ -56,6 +56,12 @@ MMM-Chores uses MagicMirror’s built in `logger` module. Log messages are print
 - For installations managed by `pm2` you can run `pm2 logs mm` (or the name you chose for MagicMirror) to tail the log file.
 - Node helper logs use the prefix `MMM-Chores` and include messages about tasks, data loading and server status.
 
+```bash
+
+pm2 logs mm | grep MMM-Chores
+
+```
+
 ## Accessing the Admin Portal
 
 1. **Default address**: `http://<mirror-ip>:5003/`
