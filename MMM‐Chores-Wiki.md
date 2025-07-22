@@ -24,6 +24,11 @@ This page collects tips and instructions for running the **MMM-Chores** module a
 ## ✅ Troubleshooting Checklist
 
 - [ ] Confirm that **MagicMirror is running** (use `pm2 status` or check the terminal if running manually).
+
+- [ ] Confirm that npm is updated to latest version
+
+- [ ] Confirm that Magicmirror is updated to latest version
+
 - [ ] Confirm that the **MMM-Chores module is present in `config/config.js`** and correctly configured.
 - [ ] Confirm that the **`adminPort` in `config.js` matches the port you're trying to access in the browser**.
 - [ ] Restart MagicMirror after any configuration change using `pm2 restart mm` or by stopping and starting the process manually.
