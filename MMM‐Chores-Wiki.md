@@ -1,5 +1,3 @@
-# MMM-Chores Wiki
-
 This page collects tips and instructions for running the **MMM-Chores** module and its admin portal. Use it as a troubleshooting reference for common issues such as reading logs, locating the admin UI and resolving port or network problems.
 
 ---
